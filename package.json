@@ -4,6 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "test": "npx playwright test",
+    "test:chrome": "npx playwright test --project=chrome",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:safari": "npx playwright test --project=safari",
     "regression": "npx playwright test --grep @regression",
     "sanity": "npx playwright test --grep @sanity",
     "datadriven": "npx playwright test --grep @datadriven"
