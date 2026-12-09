@@ -4,7 +4,7 @@ const { LoginPage } = require('../pages/LoginPage');
 const { AccountPage } = require('../pages/AccountPage');
 
 // Json -> string -> js object (same as your original)
-const dataset = JSON.parse(JSON.stringify(require('../utils/CloudBerryStoreTestData.json')));
+const dataset = JSON.parse(JSON.stringify(require('../Utils/CloudBerryStoreTestData.json')));
 const users = dataset.Sheet1;
 
 for (const data of users) {
