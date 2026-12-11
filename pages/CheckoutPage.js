@@ -32,6 +32,7 @@ class CheckoutPage {
   }
 
   async continuePayment() {
+    await this.page.locator('#modal-shipping').waitFor({state: 'hidden' });
     await this.paymentMethodsButton.click();
     await this.continueButton.click();
   }
