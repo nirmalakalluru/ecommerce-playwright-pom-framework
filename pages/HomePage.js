@@ -30,8 +30,10 @@ class HomePage {
   }
 
   async openAllLaptopsAndNotebooks() {
-    //await this.laptopsAndNotebooksMenu.hover();
-    await this.laptopsAndNotebooksMenu.click();
+    await this.laptopsAndNotebooksMenu.hover();
+    await this.showAllLaptopsAndNotebooks.waitFor({
+    state: 'visible'
+    });
     await this.showAllLaptopsAndNotebooks.click();
   }
 
